@@ -1,0 +1,21 @@
+"reg_year","fuel_group","total_cars","market_share_pct"
+2023,Petrol,730632,87.78
+2023,Diesel,66193,7.95
+2023,Hybrid,22215,2.67
+2023,Electric (EV),13301,1.60
+2023,Other,6,0.00
+2024,Petrol,754558,88.12
+2024,Diesel,55416,6.47
+2024,Hybrid,24526,2.86
+2024,Electric (EV),21789,2.54
+2024,Other,3,0.00
+2025,Petrol,743469,85.42
+2025,Diesel,50852,5.84
+2025,Electric (EV),44813,5.15
+2025,Hybrid,31190,3.58
+2025,Other,3,0.00
+2026,Petrol,638626,81.00
+2026,Electric (EV),61928,7.85
+2026,Hybrid,50954,6.46
+2026,Diesel,36904,4.68
+2026,Other,1,0.00
