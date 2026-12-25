@@ -1,0 +1,2 @@
+1. get the data from https://data.gov.my/data-catalogue/registration_transactions_car
+2. download dataset from cars_2023.csv – cars_2026.csv and upload on data/raw/ directory
