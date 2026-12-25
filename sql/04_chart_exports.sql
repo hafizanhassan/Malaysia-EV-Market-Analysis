@@ -68,5 +68,3 @@ SELECT
 FROM malaysia_cars.clean_registrations
 GROUP BY reg_month
 ORDER BY reg_month;
-
--- End of chart export queries
